@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Mundo Anime de Derek</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 20px;
+            background: linear-gradient(90deg, #ff0000, #ff7300, #ffe600);
+            color: black;
+        }
+
+        header h1 {
+            font-size: 3em;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: #16213e;
+            border-radius: 15px;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(255, 115, 0, 0.9);
+        }
+
+        .card h2 {
+            margin-bottom: 15px;
+            color: #ff7300;
+        }
+
+        .card p {
+            font-size: 0.9em;
+            line-height: 1.5em;
+        }
+
+        footer {
+            padding: 20px;
+            background: #0f3460;
+            margin-top: 40px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ff0000;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: #ff7300;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🔥 El Universo Anime de Derek 🔥</h1>
+        <p>Un verdadero fan del anime ⚔️🐉</p>
+    </header>
+
+    <section>
+        <h2>Sus Animes Favoritos</h2>
+        <div class="card-container">
+
+            <div class="card">
+                <h2>Demon Slayer</h2>
+                <p>Acción intensa, espadas, demonios y animación épica. ¡Respiración Total!</p>
+                <button onclick="alert('¡Respiración del Fuego activada! 🔥')">Activar Técnica</button>
+            </div>
+
+            <div class="card">
+                <h2>Dragon Ball</h2>
+                <p>Poderes legendarios, transformaciones increíbles y batallas históricas.</p>
+                <button onclick="alert('¡Kamehameha! 💥')">Lanzar Kamehameha</button>
+            </div>
+
+            <div class="card">
+                <h2>Anime en General</h2>
+                <p>Derek disfruta de todos los géneros: acción, aventura, fantasía y más.</p>
+                <button onclick="alert('¡Modo Otaku Supremo Activado! 😎')">Modo Otaku</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>⚡ Página creada especialmente para Derek ⚡</p>
+    </footer>
+
+</body>
+</html>
